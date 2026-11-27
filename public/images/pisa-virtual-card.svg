@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1562 1007" width="1562" height="1007" role="img" aria-label="PISA virtual card">
+  <defs>
+    <linearGradient id="cardFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="0.52" stop-color="#fbfaff" />
+      <stop offset="1" stop-color="#ece7ff" />
+    </linearGradient>
+
+    <linearGradient id="softGloss" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.9" />
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="cardShadow" x="-18%" y="-24%" width="136%" height="160%">
+      <feDropShadow dx="0" dy="24" stdDeviation="32" flood-color="#2b176e" flood-opacity="0.28" />
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="121" y="88" width="1320" height="832" rx="64" />
+    </clipPath>
+  </defs>
+
+  <g filter="url(#cardShadow)">
+    <rect x="121" y="88" width="1320" height="832" rx="64" fill="url(#cardFill)" />
+  </g>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="121" y="88" width="1320" height="832" rx="64" fill="url(#softGloss)" />
+    <rect x="122" y="89" width="1318" height="830" rx="63" fill="none" stroke="#7259ec" stroke-opacity="0.14" stroke-width="2" />
+
+    <g fill="none" stroke="#7259ec" stroke-opacity="0.09" stroke-width="2">
+      <path d="M1010 920c150-92 271-220 322-382" />
+      <path d="M1062 920c138-86 249-204 296-354" />
+      <path d="M1114 920c122-78 221-185 264-320" />
+    </g>
+
+    <text x="210" y="214" fill="#7259ec" font-family="Inter, Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="2">PISA</text>
+    <text x="1248" y="208" fill="#7259ec" fill-opacity="0.55" font-family="Inter, Arial, Helvetica, sans-serif" font-size="22" font-weight="600" letter-spacing="6" text-anchor="end">VIRTUAL</text>
+
+    <text x="210" y="614" fill="#2b2154" font-family="Inter, Arial, Helvetica, sans-serif" font-size="52" font-weight="500" letter-spacing="6">••••  ••••  ••••  4021</text>
+
+    <text x="210" y="758" fill="#7259ec" fill-opacity="0.55" font-family="Inter, Arial, Helvetica, sans-serif" font-size="18" font-weight="600" letter-spacing="3">CARDHOLDER</text>
+    <text x="210" y="806" fill="#2b2154" font-family="Inter, Arial, Helvetica, sans-serif" font-size="30" font-weight="600" letter-spacing="2">PRINCE JOSHUA CHITSEKA</text>
+
+    <text x="1248" y="758" fill="#7259ec" fill-opacity="0.55" font-family="Inter, Arial, Helvetica, sans-serif" font-size="18" font-weight="600" letter-spacing="3" text-anchor="end">VALID THRU</text>
+    <text x="1248" y="806" fill="#2b2154" font-family="Inter, Arial, Helvetica, sans-serif" font-size="30" font-weight="600" letter-spacing="2" text-anchor="end">12/29</text>
+  </g>
+</svg>
