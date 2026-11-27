@@ -8,7 +8,7 @@ export function Hero() {
     <section className="hero-section" id="top">
       <div className="container hero-grid">
         <Reveal className="hero-copy">
-          <span className="eyebrow eyebrow--lime">Airtel Money & Mpamba Accepted</span>
+          <span className="eyebrow eyebrow--lime">FIAT DEPOSIT COMING SOON</span>
 
           <h1 className="hero-title">SPEND CRYPTO LIKE FIAT.</h1>
 
@@ -17,7 +17,7 @@ export function Hero() {
           </p>
 
           <PillButton href="#download" variant="dark" showIcon={false}>
-            Get the App
+            Get Started
           </PillButton>
         </Reveal>
 
