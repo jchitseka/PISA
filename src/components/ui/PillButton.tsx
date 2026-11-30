@@ -1,7 +1,7 @@
 import type { AnchorHTMLAttributes, ReactNode } from 'react';
 import { ArrowUpRightIcon } from './Icons';
 
-type Variant = 'lime' | 'dark' | 'outline' | 'glass';
+type Variant = 'lime' | 'dark' | 'outline';
 
 interface PillButtonProps extends AnchorHTMLAttributes<HTMLAnchorElement> {
   variant?: Variant;

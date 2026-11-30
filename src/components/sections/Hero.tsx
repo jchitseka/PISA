@@ -1,4 +1,3 @@
-import { PillButton } from '../ui/PillButton';
 import { Reveal } from '../ui/Reveal';
 
 const asset = (path: string) => `${import.meta.env.BASE_URL}${path}`;
@@ -18,15 +17,6 @@ export function Hero() {
           <p className="hero-subtitle">
             Spend your crypto anywhere with our stablecoin backed virtual cards.
           </p>
-
-          <div className="hero-actions">
-            <PillButton href="#download" variant="glass">
-              Get Started
-            </PillButton>
-            <PillButton href="#download" variant="glass">
-              Get App Now
-            </PillButton>
-          </div>
         </Reveal>
 
         <Reveal className="hero-visual" delay={100}>
