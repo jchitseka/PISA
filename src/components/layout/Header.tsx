@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { navLinks } from '../../data/site';
+import { ArrowUpRightIcon } from '../ui/Icons';
 
 export function Header() {
   const [open, setOpen] = useState(false);
@@ -25,6 +26,7 @@ export function Header() {
         <div className="header-actions">
           <a className="header-cta" href="#download">
             Get App Now
+            <ArrowUpRightIcon className="header-cta__icon" />
           </a>
 
           <button

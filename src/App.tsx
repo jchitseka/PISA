@@ -7,9 +7,13 @@ import { Footer } from './components/layout/Footer';
 export default function App() {
   return (
     <>
-      <Header />
+      <div className="hero-frame">
+        <div className="hero-stage">
+          <Header />
+          <Hero />
+        </div>
+      </div>
       <main>
-        <Hero />
         <CardSection />
         <FAQ />
       </main>
