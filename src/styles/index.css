@@ -71,6 +71,41 @@
   font-style: normal;
   font-display: swap;
 }
+@font-face {
+  font-family: 'Haffer XH';
+  src: url('/fonts/HafferXH-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Haffer XH';
+  src: url('/fonts/HafferXH-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Haffer XH';
+  src: url('/fonts/HafferXH-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Haffer XH';
+  src: url('/fonts/HafferXH-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Haffer XH';
+  src: url('/fonts/HafferXH-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
 
 /* =========================================================
    Tokens
@@ -78,8 +113,8 @@
 :root {
   --cream: #fef9f0;
   --paper: #fffdf7;
-  --display-font: 'Lemon', 'Inter', Arial, Helvetica, sans-serif;
-  --ui-font: 'Geist', 'Inter', Arial, Helvetica, sans-serif;
+  --display-font: 'Haffer XH', Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --ui-font: 'Haffer XH', Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --ink: #111111;
   --dark: #121212;
   --muted: #706c64;
@@ -114,11 +149,11 @@ body {
   min-width: 320px;
   background: var(--cream);
   color: var(--ink);
-  font-family: 'Inter', Arial, Helvetica, sans-serif;
+  font-family: var(--ui-font);
   font-size: 16px;
   font-weight: 400;
-  line-height: 1.35;
-  letter-spacing: -0.02em;
+  line-height: 1.4;
+  letter-spacing: normal;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -188,11 +223,10 @@ p {
   align-items: center;
   gap: 10px;
   color: var(--muted);
-  font-family: var(--display-font);
-  font-size: 18px;
-  font-weight: 600;
-  font-feature-settings: 'salt';
-  line-height: 85.351%;
+  font-family: var(--ui-font);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 19.6px;
   letter-spacing: normal;
   text-transform: uppercase;
 }
@@ -221,9 +255,8 @@ p {
 .hero-title,
 .footer-cta__title {
   font-family: var(--display-font);
-  font-weight: 600;
-  font-feature-settings: 'salt';
-  line-height: 85.351%;
+  font-weight: 500;
+  line-height: 1.02;
   letter-spacing: normal;
   overflow-wrap: break-word;
 }
@@ -234,12 +267,12 @@ p {
 }
 
 .section-subtitle {
-  max-width: 620px;
+  max-width: 460px;
   color: var(--muted);
-  font-size: clamp(18px, 1.45vw, 20px);
-  font-weight: 300;
-  line-height: normal;
-  letter-spacing: -0.04em;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 22.4px;
+  letter-spacing: normal;
 }
 
 .pill-button {
@@ -249,11 +282,11 @@ p {
   min-height: 56px;
   padding: 0 30px;
   border-radius: 99px;
-  font-family: 'Inter', Arial, Helvetica, sans-serif;
-  font-size: 16px;
+  font-family: var(--ui-font);
+  font-size: 14px;
   font-weight: 500;
-  line-height: normal;
-  letter-spacing: -0.04em;
+  line-height: 19.6px;
+  letter-spacing: normal;
   transition:
     transform 0.25s ease,
     background-color 0.25s ease,
@@ -292,7 +325,8 @@ p {
   color: #fff;
   font-family: var(--ui-font);
   font-size: 14px;
-  font-weight: 400;
+  font-weight: 500;
+  line-height: 19.6px;
   letter-spacing: normal;
 }
 
@@ -358,8 +392,8 @@ p {
   color: rgba(255, 255, 255, 0.8);
   font-family: var(--ui-font);
   font-size: 14px;
-  font-weight: 400;
-  line-height: 20px;
+  font-weight: 500;
+  line-height: 19.6px;
   letter-spacing: normal;
 }
 
@@ -391,8 +425,8 @@ p {
   color: #fff;
   font-family: var(--ui-font);
   font-size: 14px;
-  font-weight: 400;
-  line-height: 20px;
+  font-weight: 500;
+  line-height: 19.6px;
   letter-spacing: normal;
 }
 
@@ -478,11 +512,11 @@ p {
 
 .hero-title {
   color: #fff;
-  font-family: var(--ui-font);
+  font-family: var(--display-font);
   font-size: 64px;
-  font-weight: 600;
-  line-height: 1;
-  letter-spacing: -0.04em;
+  font-weight: 500;
+  line-height: 1.02;
+  letter-spacing: normal;
 }
 
 .hero-title span {
@@ -491,12 +525,12 @@ p {
 }
 
 .hero-subtitle {
-  max-width: 484px;
-  color: rgba(255, 255, 255, 0.8);
+  max-width: 460px;
+  color: rgba(255, 255, 255, 0.82);
   font-family: var(--ui-font);
-  font-size: 18px;
+  font-size: 16px;
   font-weight: 400;
-  line-height: 28px;
+  line-height: 22.4px;
   letter-spacing: normal;
 }
 
@@ -653,11 +687,10 @@ p {
   text-align: left;
   font-family: var(--display-font);
   font-size: 20px;
-  font-weight: 600;
-  font-feature-settings: 'salt';
-  line-height: 85.351%;
+  font-weight: 500;
+  line-height: 28px;
   letter-spacing: normal;
-  text-transform: uppercase;
+  text-transform: none;
 }
 
 .faq-item__toggle {
@@ -764,9 +797,8 @@ p {
   font-family: var(--display-font);
   font-size: 32px;
   font-weight: 600;
-  font-feature-settings: 'salt';
-  line-height: 85.351%;
-  letter-spacing: normal;
+  line-height: 1;
+  letter-spacing: -0.02em;
 }
 
 .social-list {
@@ -992,7 +1024,7 @@ p {
   }
 
   .hero-title {
-    font-size: clamp(52px, 11vw, 84px);
+    font-size: 64px;
   }
 
   .card-panel {
@@ -1063,8 +1095,8 @@ p {
   }
 
   .hero-title {
-    font-size: clamp(46px, 13.5vw, 68px);
-    line-height: 0.92;
+    font-size: 56px;
+    line-height: 1.02;
   }
 
   .section-title,
@@ -1145,6 +1177,7 @@ p {
 
   .hero-title {
     font-size: 56px;
+    line-height: 1.02;
   }
 }
 
@@ -1206,12 +1239,12 @@ p {
 
   .hero-title {
     font-size: 36px;
-    line-height: 1;
+    line-height: 1.02;
   }
 
   .hero-subtitle {
     font-size: 16px;
-    line-height: 24px;
+    line-height: 22.4px;
   }
 
   .hero-actions {
